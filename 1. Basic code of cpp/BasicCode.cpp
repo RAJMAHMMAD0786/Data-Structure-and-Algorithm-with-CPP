@@ -32,6 +32,28 @@ int main()
      int age1;
      cout<<"Enter you age :"<<endl;
      cin >> age;
-     cout <<"The age is :"<<age;
+     cout <<"The age is :"<<age<<endl;
+
+
+    //  5. Operators
+    int a = 10, b = 3;
+
+    cout << "Addition: " << a + b << endl;
+    cout << "Subtraction: " << a - b << endl;
+    cout << "Multiplication: " << a * b << endl;
+    cout << "Division: " << a / b << endl;
+    cout << "Modulus: " << a % b << endl;
+
+
+    // 6. If-Else Statement
+    int age2;
+    cout << "Enter your age2: ";
+    cin >> age2;
+
+    if (age2 >= 18) {
+        cout << "You are eligible to vote.";
+    } else {
+        cout << "You are not eligible to vote.";
+    }
 
 }
