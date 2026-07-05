@@ -3,30 +3,29 @@
 #include<iostream>
 using namespace std;
 
-/*
-int fib(int n)
-{
-    if(n==0 || n==1)
-    {
-        return n;
-    }
 
-    return fib(n-1)+fib(n-2);
-}
+// int fib(int n)
+// {
+//     if(n==0 || n==1)
+//     {
+//         return n;
+//     }
 
-int main()
-{
-    int n;
-    cout<<"Enter an number you want to find a fibnacci series :"<<endl;
-    cin>>n;
+//     return fib(n-1)+fib(n-2);
+// }
 
-    int result=fib(n);
+// int main()
+// {
+//     int n;
+//     cout<<"Enter an number you want to find a fibnacci series :"<<endl;
+//     cin>>n;
 
-    cout<<"The fibnacci series of the given n number is :"<<result<<endl;
+//     int result=fib(n);
 
-    return 0;
-}
-*/
+//     cout<<"The fibnacci series of the given n number is :"<<result<<endl;
+
+//     return 0;
+// }
 
 
 
@@ -51,4 +50,5 @@ int main()
         b=NextNumber;
     }
 }
+
 
