@@ -20,7 +20,7 @@ int sortZeroOne(int arr[],int size)
         end--;
     }
 
-    // swap ke liye 
+    // If both condition is not staisfy then do it. 
     while(start<end)
     {
         swap(arr[start],arr[end]);
